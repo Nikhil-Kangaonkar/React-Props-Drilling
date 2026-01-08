@@ -1,0 +1,136 @@
+* {
+  margin:0;
+  padding:0;
+  box-sizing: border-box;
+  font-family: 'helvetica neue';
+}
+
+html,
+body {
+  height: 100%;
+  width: 100%;
+}
+
+.parent {
+  min-height: max-content;
+  width:100%;
+  background-color: #111;
+  padding: 40px;
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  flex-wrap: wrap;
+}
+
+.parent .card {
+  height:max-content;
+  width: 300px;;
+  background-color: #fff;
+  border-radius: 7%;
+  padding: 20px;
+}
+
+.parent .card .top{
+  height:80px;
+  width:100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px;
+  border-bottom: 2px solid #1111119c;
+}
+
+.parent .card .top img{
+  height:45px;
+  width:45px;
+  border-radius: 50%;
+  object-fit: cover;
+  border:1px solid #444444e8;
+  
+  
+}
+.parent .card .top .save {
+  height:40px;
+  width: 80px;
+  font-size: 20px;
+  background-color: #0800ffe1;
+  color: #fff;
+  border-radius: 10px;
+  border:1px solid #fff;
+}
+
+.parent .card .top .save:hover {
+  transition-duration: 2ms;
+  color:#0800ffe1;
+  background-color: #ffffff;
+  transition: 2ms;
+}
+
+
+.parent .card .hero {
+  padding:20px;
+  color: #111;
+  border-bottom: 2px solid #1111119c;
+  height: 30vh;
+}
+
+.parent .card .hero .name{
+  font-size:20px;
+  font-weight: bold;
+  display: flex;
+  align-items: center;
+  padding-bottom: 10px;
+
+}
+
+.parent .card .hero span{
+  font-size: 15px;
+  color:#444444b1;
+  padding-left: 20px;
+}
+
+.parent .card .hero .position {
+  padding-bottom: 10px;
+  display: flex;
+  align-items: center;
+}
+
+.parent .card .hero .description{
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+}
+
+.parent .card .hero .description .desc1, .desc2{
+  padding: 3px 6px;
+  border: 2px solid #11111138;
+  color: #ffffffc5;
+  background-color: #11111164;
+  margin-right: 10px;
+}
+
+.parent .card .bottom {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px;
+}
+
+
+.parent .card .bottom .location {
+  font-weight:lighter;
+  display: inline;
+  color: #111111b0;
+}
+
+.parent .card .bottom .apply {
+  height: 5vh;
+  width: max-content;
+  background-color: #000000;
+  color: #fff;
+  border-radius: 10px;
+  border:1px solid #fff;
+  padding: 4px 7px;
+  display: flex;
+  align-items: center;
+}
